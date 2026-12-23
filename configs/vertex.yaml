@@ -1,0 +1,11 @@
+# Needs GOOGLE_CLOUD_PROJECT and `gcloud auth application-default login`.
+provider: vertex
+generate_model: gemini-3.1-flash-lite
+judge_model: gemini-3.8-flash
+embed_model: gemini-embedding-001
+thinking_level: low
+budget_usd: 15.0
+prices:  # USD per 1M tokens (input, output), read 2026-12-23
+  gemini-3.1-flash-lite: [0.25, 1.50]
+  gemini-3.8-flash: [1.50, 7.50]  # the 2027 price; half this until 2026-12-31
+  gemini-embedding-001: [0.15, 0.0]

@@ -1,0 +1,5 @@
+.cache/
+.index/
+runs/
+data/
+__pycache__/

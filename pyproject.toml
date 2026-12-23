@@ -1,0 +1,13 @@
+[project]
+name = "graphgauge"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2", "numpy", "PyYAML", "requests", "pypdf"]
+
+[project.optional-dependencies]
+vertex = ["google-genai"]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

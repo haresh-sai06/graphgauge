@@ -1,0 +1,6 @@
+pydantic>=2
+numpy
+PyYAML
+requests
+pypdf
+pytest

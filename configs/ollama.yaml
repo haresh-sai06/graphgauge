@@ -1,0 +1,5 @@
+provider: ollama
+generate_model: qwen2.5:7b
+judge_model: qwen2.5:7b  # same model answers and judges, so judged scores are weak evidence
+embed_model: nomic-embed-text
+temperature: 0.0
