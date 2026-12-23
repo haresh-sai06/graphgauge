@@ -151,3 +151,7 @@ docs/             design notes
 ```
 
 HotpotQA is distributed under CC BY-SA 4.0 by its authors and is not included in this repository.
+
+## License
+
+[MIT](LICENSE). This covers the code here, not datasets you download.
